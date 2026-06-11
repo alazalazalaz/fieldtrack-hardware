@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" font-family="Arial, sans-serif">
+  <!-- 背景 -->
+  <rect width="900" height="700" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1e293b">Blink 接线图 — ESP32-S3-WROOM-1 + 面包板</text>
+  <text x="450" y="52" text-anchor="middle" font-size="13" fill="#64748b">Step 1: 烧录 Blink 只需要 USB-C 线，无需外部接线。本图同时标注后续 IMU 预留位置。</text>
+
+  <!-- 面包板 -->
+  <!-- 主区域 -->
+  <rect x="80" y="110" width="740" height="430" fill="#fafafa" stroke="#94a3b8" stroke-width="2" rx="4"/>
+  <!-- 上下电源轨标签 -->
+  <text x="20" y="145" font-size="11" fill="#ef4444" font-weight="bold">+ (红线)</text>
+  <text x="20" y="190" font-size="11" fill="#3b82f6" font-weight="bold">- (蓝线)</text>
+  <text x="20" y="495" font-size="11" fill="#ef4444" font-weight="bold">+ (红线)</text>
+  <text x="20" y="540" font-size="11" fill="#3b82f6" font-weight="bold">- (蓝线)</text>
+
+  <!-- 电源轨孔点（红线 +） -->
+  <g fill="#fca5a5">
+    <!-- 上 + -->
+    <circle cx="120" cy="140" r="3"/><circle cx="150" cy="140" r="3"/><circle cx="180" cy="140" r="3"/><circle cx="210" cy="140" r="3"/><circle cx="240" cy="140" r="3"/><circle cx="270" cy="140" r="3"/><circle cx="300" cy="140" r="3"/><circle cx="330" cy="140" r="3"/><circle cx="360" cy="140" r="3"/><circle cx="390" cy="140" r="3"/><circle cx="420" cy="140" r="3"/><circle cx="450" cy="140" r="3"/><circle cx="480" cy="140" r="3"/><circle cx="510" cy="140" r="3"/><circle cx="540" cy="140" r="3"/><circle cx="570" cy="140" r="3"/><circle cx="600" cy="140" r="3"/><circle cx="630" cy="140" r="3"/><circle cx="660" cy="140" r="3"/><circle cx="690" cy="140" r="3"/><circle cx="720" cy="140" r="3"/><circle cx="750" cy="140" r="3"/><circle cx="780" cy="140" r="3"/>
+    <!-- 下 + -->
+    <circle cx="120" cy="490" r="3"/><circle cx="150" cy="490" r="3"/><circle cx="180" cy="490" r="3"/><circle cx="210" cy="490" r="3"/><circle cx="240" cy="490" r="3"/><circle cx="270" cy="490" r="3"/><circle cx="300" cy="490" r="3"/><circle cx="330" cy="490" r="3"/><circle cx="360" cy="490" r="3"/><circle cx="390" cy="490" r="3"/><circle cx="420" cy="490" r="3"/><circle cx="450" cy="490" r="3"/><circle cx="480" cy="490" r="3"/><circle cx="510" cy="490" r="3"/><circle cx="540" cy="490" r="3"/><circle cx="570" cy="490" r="3"/><circle cx="600" cy="490" r="3"/><circle cx="630" cy="490" r="3"/><circle cx="660" cy="490" r="3"/><circle cx="690" cy="490" r="3"/><circle cx="720" cy="490" r="3"/><circle cx="750" cy="490" r="3"/><circle cx="780" cy="490" r="3"/>
+  </g>
+  <!-- 电源轨孔点（蓝线 -） -->
+  <g fill="#93c5fd">
+    <circle cx="120" cy="185" r="3"/><circle cx="150" cy="185" r="3"/><circle cx="180" cy="185" r="3"/><circle cx="210" cy="185" r="3"/><circle cx="240" cy="185" r="3"/><circle cx="270" cy="185" r="3"/><circle cx="300" cy="185" r="3"/><circle cx="330" cy="185" r="3"/><circle cx="360" cy="185" r="3"/><circle cx="390" cy="185" r="3"/><circle cx="420" cy="185" r="3"/><circle cx="450" cy="185" r="3"/><circle cx="480" cy="185" r="3"/><circle cx="510" cy="185" r="3"/><circle cx="540" cy="185" r="3"/><circle cx="570" cy="185" r="3"/><circle cx="600" cy="185" r="3"/><circle cx="630" cy="185" r="3"/><circle cx="660" cy="185" r="3"/><circle cx="690" cy="185" r="3"/><circle cx="720" cy="185" r="3"/><circle cx="750" cy="185" r="3"/><circle cx="780" cy="185" r="3"/>
+    <circle cx="120" cy="535" r="3"/><circle cx="150" cy="535" r="3"/><circle cx="180" cy="535" r="3"/><circle cx="210" cy="535" r="3"/><circle cx="240" cy="535" r="3"/><circle cx="270" cy="535" r="3"/><circle cx="300" cy="535" r="3"/><circle cx="330" cy="535" r="3"/><circle cx="360" cy="535" r="3"/><circle cx="390" cy="535" r="3"/><circle cx="420" cy="535" r="3"/><circle cx="450" cy="535" r="3"/><circle cx="480" cy="535" r="3"/><circle cx="510" cy="535" r="3"/><circle cx="540" cy="535" r="3"/><circle cx="570" cy="535" r="3"/><circle cx="600" cy="535" r="3"/><circle cx="630" cy="535" r="3"/><circle cx="660" cy="535" r="3"/><circle cx="690" cy="535" r="3"/><circle cx="720" cy="535" r="3"/><circle cx="750" cy="535" r="3"/><circle cx="780" cy="535" r="3"/>
+  </g>
+  <!-- 电源轨红线（贯通示意） -->
+  <line x1="100" y1="140" x2="800" y2="140" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+  <line x1="100" y1="490" x2="800" y2="490" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+  <line x1="100" y1="185" x2="800" y2="185" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+  <line x1="100" y1="535" x2="800" y2="535" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/>
+
+  <!-- 上下两区，中间凹槽 -->
+  <rect x="100" y="220" width="700" height="245" fill="#e2e8f0" opacity="0.3"/>
+  <text x="450" y="345" text-anchor="middle" font-size="10" fill="#94a3b8" font-style="italic">— 面包板中央凹槽（贴双面胶 / DIP 芯片对正）—</text>
+
+  <!-- 中间区域孔点（简化为几列示意） -->
+  <g fill="#cbd5e1">
+    <!-- 上半区 -->
+    <g>
+      <circle cx="100" cy="230" r="2"/><circle cx="130" cy="230" r="2"/><circle cx="160" cy="230" r="2"/><circle cx="190" cy="230" r="2"/><circle cx="220" cy="230" r="2"/><circle cx="250" cy="230" r="2"/><circle cx="280" cy="230" r="2"/><circle cx="310" cy="230" r="2"/><circle cx="340" cy="230" r="2"/><circle cx="370" cy="230" r="2"/><circle cx="400" cy="230" r="2"/><circle cx="430" cy="230" r="2"/><circle cx="460" cy="230" r="2"/><circle cx="490" cy="230" r="2"/><circle cx="520" cy="230" r="2"/><circle cx="550" cy="230" r="2"/><circle cx="580" cy="230" r="2"/><circle cx="610" cy="230" r="2"/><circle cx="640" cy="230" r="2"/><circle cx="670" cy="230" r="2"/><circle cx="700" cy="230" r="2"/><circle cx="730" cy="230" r="2"/><circle cx="760" cy="230" r="2"/><circle cx="790" cy="230" r="2"/>
+    </g>
+  </g>
+
+  <!-- ===== ESP32-S3-WROOM-1 板子（占位在上半区左侧） ===== -->
+  <g transform="translate(150, 200)">
+    <!-- 板子PCB -->
+    <rect x="0" y="0" width="200" height="135" fill="#1e3a8a" stroke="#1e40af" stroke-width="1.5" rx="4"/>
+    <!-- USB-C 接口 -->
+    <rect x="80" y="-12" width="40" height="14" fill="#9ca3af" stroke="#4b5563" stroke-width="1"/>
+    <text x="100" y="-1" text-anchor="middle" font-size="7" fill="#374151">USB-C</text>
+    <!-- 芯片位置 -->
+    <rect x="80" y="35" width="40" height="40" fill="#0f172a" stroke="#475569" stroke-width="1"/>
+    <text x="100" y="59" text-anchor="middle" font-size="6" fill="#94a3b8">ESP32-S3</text>
+    <!-- 板载 LED（标在 GPIO48 位置） -->
+    <circle cx="30" cy="100" r="4" fill="#fbbf24" stroke="#b45309" stroke-width="1"/>
+    <text x="30" y="125" text-anchor="middle" font-size="7" fill="#fef3c7" font-weight="bold">LED</text>
+    <text x="30" y="135" text-anchor="middle" font-size="6" fill="#cbd5e1">GPIO48</text>
+    <!-- 板子名称 -->
+    <text x="100" y="20" text-anchor="middle" font-size="9" font-weight="bold" fill="#fff">ESP32-S3-WROOM-1</text>
+    <text x="100" y="30" text-anchor="middle" font-size="7" fill="#cbd5e1">DevKitC-1</text>
+
+    <!-- 左侧排针（标注几个关键引脚） -->
+    <!-- GND -->
+    <rect x="-6" y="20" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="-9" y="25" text-anchor="end" font-size="7" fill="#3b82f6" font-weight="bold">GND</text>
+    <!-- 3V3 -->
+    <rect x="-6" y="35" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="-9" y="40" text-anchor="end" font-size="7" fill="#ef4444" font-weight="bold">3V3</text>
+    <!-- GPIO8 (SDA, 后续接 IMU) -->
+    <rect x="-6" y="65" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="-9" y="70" text-anchor="end" font-size="7" fill="#7c3aed" font-weight="bold">GPIO8</text>
+    <text x="-9" y="78" text-anchor="end" font-size="6" fill="#a78bfa">SDA</text>
+    <!-- GPIO9 (SCL, 后续接 IMU) -->
+    <rect x="-6" y="80" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="-9" y="85" text-anchor="end" font-size="7" fill="#7c3aed" font-weight="bold">GPIO9</text>
+    <text x="-9" y="93" text-anchor="end" font-size="6" fill="#a78bfa">SCL</text>
+
+    <!-- 右侧排针 -->
+    <!-- 5V -->
+    <rect x="200" y="20" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="209" y="25" font-size="7" fill="#dc2626" font-weight="bold">5V</text>
+    <!-- GPIO17 (GPS TX, 后续) -->
+    <rect x="200" y="65" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="209" y="70" font-size="7" fill="#ea580c" font-weight="bold">GPIO17</text>
+    <text x="209" y="78" font-size="6" fill="#fb923c">GPS TX</text>
+    <!-- GPIO18 (GPS RX, 后续) -->
+    <rect x="200" y="80" width="6" height="6" fill="#d4d4d8" stroke="#52525b"/>
+    <text x="209" y="85" font-size="7" fill="#ea580c" font-weight="bold">GPIO18</text>
+    <text x="209" y="93" font-size="6" fill="#fb923c">GPS RX</text>
+  </g>
+
+  <!-- ===== MPU6050 模块位置（后续 Step 2 用，先用虚线框占位） ===== -->
+  <g transform="translate(500, 230)" opacity="0.5">
+    <rect x="0" y="0" width="120" height="80" fill="#374151" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 3" rx="3"/>
+    <text x="60" y="20" text-anchor="middle" font-size="9" font-weight="bold" fill="#fbbf24">MPU6050</text>
+    <text x="60" y="32" text-anchor="middle" font-size="7" fill="#d1d5db">（Step 2 接入）</text>
+    <!-- 占位引脚 -->
+    <circle cx="15" cy="50" r="2" fill="#d1d5db"/><text x="15" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">VCC</text>
+    <circle cx="35" cy="50" r="2" fill="#d1d5db"/><text x="35" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">GND</text>
+    <circle cx="55" cy="50" r="2" fill="#d1d5db"/><text x="55" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">SDA</text>
+    <circle cx="75" cy="50" r="2" fill="#d1d5db"/><text x="75" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">SCL</text>
+    <circle cx="95" cy="50" r="2" fill="#d1d5db"/><text x="95" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">AD0</text>
+  </g>
+
+  <!-- ===== GPS 模块位置（后续 Step 3 用） ===== -->
+  <g transform="translate(660, 230)" opacity="0.5">
+    <rect x="0" y="0" width="120" height="80" fill="#1f2937" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 3" rx="3"/>
+    <text x="60" y="20" text-anchor="middle" font-size="9" font-weight="bold" fill="#67e8f9">NEO-M8N-0-10</text>
+    <text x="60" y="32" text-anchor="middle" font-size="7" fill="#d1d5db">（Step 3 接入）</text>
+    <circle cx="20" cy="50" r="2" fill="#d1d5db"/><text x="20" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">VCC</text>
+    <circle cx="40" cy="50" r="2" fill="#d1d5db"/><text x="40" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">GND</text>
+    <circle cx="60" cy="50" r="2" fill="#d1d5db"/><text x="60" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">TX</text>
+    <circle cx="80" cy="50" r="2" fill="#d1d5db"/><text x="80" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">RX</text>
+    <circle cx="100" cy="50" r="2" fill="#d1d5db"/><text x="100" y="70" text-anchor="middle" font-size="6" fill="#d1d5db">PPS</text>
+  </g>
+
+  <!-- 标注：Blink 不需要任何外部接线 -->
+  <g transform="translate(380, 460)">
+    <rect x="0" y="0" width="350" height="60" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="6"/>
+    <text x="175" y="22" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">⚡ Blink 阶段只需 USB-C 线</text>
+    <text x="175" y="40" text-anchor="middle" font-size="10" fill="#78350f">板载 LED（黄点）在 GPIO48，烧录即闪烁</text>
+    <text x="175" y="54" text-anchor="middle" font-size="9" fill="#a16207">不需要面包板接线，板子直接插电脑即可</text>
+  </g>
+
+  <!-- 图例 -->
+  <g transform="translate(80, 575)">
+    <text x="0" y="0" font-size="12" font-weight="bold" fill="#1e293b">📌 图例说明</text>
+    <circle cx="10" cy="20" r="4" fill="#fbbf24" stroke="#b45309"/>
+    <text x="22" y="24" font-size="10" fill="#475569">板载 LED（GPIO48）</text>
+    <line x1="0" y1="40" x2="20" y2="40" stroke="#ef4444" stroke-width="2"/>
+    <text x="22" y="44" font-size="10" fill="#475569">红线 = 电源正极（3.3V / 5V）</text>
+    <line x1="0" y1="60" x2="20" y2="60" stroke="#3b82f6" stroke-width="2"/>
+    <text x="22" y="64" font-size="10" fill="#475569">蓝线 = 电源负极（GND）</text>
+    <line x1="0" y1="80" x2="20" y2="80" stroke="#7c3aed" stroke-width="2"/>
+    <text x="22" y="84" font-size="10" fill="#475569">紫线 = I2C（SDA / SCL，后续 IMU 用）</text>
+    <line x1="0" y1="100" x2="20" y2="100" stroke="#ea580c" stroke-width="2"/>
+    <text x="22" y="104" font-size="10" fill="#475569">橙线 = UART（TX / RX，后续 GPS 用）</text>
+  </g>
+
+  <g transform="translate(420, 575)">
+    <text x="0" y="0" font-size="12" font-weight="bold" fill="#1e293b">📋 烧录步骤（VSCode ESP-IDF）</text>
+    <text x="0" y="22" font-size="10" fill="#475569">1. 状态栏选端口：COMx（Win）或 /dev/ttyUSB0（Linux）</text>
+    <text x="0" y="40" font-size="10" fill="#475569">2. 状态栏选芯片：esp32s3</text>
+    <text x="0" y="58" font-size="10" fill="#475569">3. 点 🔨 Build → 编译通过</text>
+    <text x="0" y="76" font-size="10" fill="#475569">4. 点 ⚡ Flash → 烧录</text>
+    <text x="0" y="94" font-size="10" fill="#475569">5. 点 📺 Monitor → 看到串口输出 + 板载 LED 闪</text>
+  </g>
+</svg>
